@@ -1,0 +1,18 @@
+Architecture Overview:
+
+1. Data Source:
+AIKosh (IndiaAI) open government datasets
+
+2. Data Ingestion:
+Python-based ETL pipeline ingests AIKosh CSV datasets and standardizes them into a governance data model with metadata and confidence scoring.
+
+3. Storage:
+PostgreSQL database stores normalized, aggregated, and anonymized data.
+
+4. Backend:
+FastAPI exposes clean, read-only APIs for analytics access.
+
+5. Visualization:
+Streamlit dashboard consumes backend APIs to present KPIs, charts, and policy insights.
+
+The architecture is lightweight, explainable, reproducible, and deployable on government or cloud infrastructure.

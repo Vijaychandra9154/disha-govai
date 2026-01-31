@@ -1,0 +1,29 @@
+Project Title:
+DISHA-GovAI: District Infrastructure Intelligence using AIKosh Data
+
+Problem Statement:
+District administrations have access to multiple government datasets, but lack integrated, actionable intelligence. Infrastructure planning decisions are often delayed due to fragmented data, manual reporting, and lack of prioritization tools.
+
+Solution:
+DISHA-GovAI is an AI-powered governance dashboard built using AIKosh datasets. It converts static public data into real-time KPIs, visual insights, and policy-relevant intelligence for district and sub-district administrators.
+
+The current MVP demonstrates this using the AIKosh dataset on Cold Storage Facilities for Horticulture Crops (2019–20).
+
+Key Features:
+- AIKosh dataset ingestion with full data lineage
+- Taluk-level infrastructure capacity analysis
+- Explainable analytics suitable for public sector use
+- Interactive dashboard with KPIs and charts
+- Policy insights for infrastructure investment planning
+
+Innovation:
+Instead of black-box AI, the solution focuses on explainable, decision-oriented intelligence aligned with government deployment requirements.
+
+Expected Impact:
+- Faster identification of infrastructure gaps
+- Evidence-based allocation of subsidies and investments
+- Reduced manual reporting effort
+- Improved post-harvest infrastructure planning
+
+Pilot Readiness:
+The solution is pilot-ready and can be extended to multiple datasets, districts, and infrastructure sectors.

@@ -1,0 +1,12 @@
+Demo Instructions:
+
+1. Start backend:
+   uvicorn main:app --reload
+
+2. Start dashboard:
+   streamlit run app.py
+
+3. Open browser dashboard:
+   View KPIs, bar chart, and governance insights based on AIKosh data.
+
+Screenshots included demonstrate system functionality.

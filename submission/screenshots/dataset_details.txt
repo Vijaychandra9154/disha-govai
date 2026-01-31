@@ -1,0 +1,17 @@
+Dataset Name:
+Cold Storage Facilities for Horticulture Crops – Capacity in Tonnes (2019–20)
+
+Dataset ID:
+cold_storage_facilities_for_horticulture_crops_capacity_in_tones_2019_20
+
+Source:
+AIKosh (IndiaAI)
+
+Level:
+Taluk-level
+
+Usage:
+Used to analyze cold storage infrastructure capacity distribution and identify regional gaps for policy planning.
+
+Privacy:
+Dataset is aggregated and contains no personally identifiable information.
